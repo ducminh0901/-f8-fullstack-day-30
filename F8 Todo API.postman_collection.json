@@ -1,0 +1,107 @@
+{
+    "info": {
+        "_postman_id": "09601033-3323-48b8-ae76-220dc5134836",
+        "name": "F8 Todo API",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+        "_exporter_id": "48572808",
+        "_collection_link": "https://minhndf8-3066882.postman.co/workspace/Minh-Nguy%E1%BB%85n-%C4%90%E1%BB%A9c's-Workspace~969039c1-2849-4531-8bfd-9f75e995cfcc/collection/48572808-09601033-3323-48b8-ae76-220dc5134836?action=share&source=collection_link&creator=48572808"
+    },
+    "item": [
+        {
+            "name": "Task",
+            "item": [
+                {
+                    "name": "Get all tasks",
+                    "protocolProfileBehavior": {
+                        "disableBodyPruning": true
+                    },
+                    "request": {
+                        "method": "GET",
+                        "header": [],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        },
+                        "url": {
+                            "raw": "{{BASE_API}}/tasks",
+                            "host": ["{{BASE_API}}"],
+                            "path": ["tasks"]
+                        }
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Create new tasks",
+                    "request": {
+                        "method": "POST",
+                        "header": [],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\r\n    \"title\": \"Nấu cơm\",\r\n    \"complete\":\"false\"\r\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        },
+                        "url": {
+                            "raw": "{{BASE_API}}/tasks",
+                            "host": ["{{BASE_API}}"],
+                            "path": ["tasks"]
+                        }
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Edit tasks",
+                    "request": {
+                        "method": "PATCH",
+                        "header": [],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\r\n    \"title\": \"Giặt quần áo 2\",\r\n    \"complete\":\"false\"\r\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        },
+                        "url": {
+                            "raw": "{{BASE_API}}/tasks/b216",
+                            "host": ["{{BASE_API}}"],
+                            "path": ["tasks", "b216"]
+                        }
+                    },
+                    "response": []
+                },
+                {
+                    "name": "Delete tasks",
+                    "request": {
+                        "method": "DELETE",
+                        "header": [],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\r\n    \"title\": \"Giặt quần áo 2\",\r\n    \"complete\":\"false\"\r\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        },
+                        "url": {
+                            "raw": "{{BASE_API}}/tasks/2098",
+                            "host": ["{{BASE_API}}"],
+                            "path": ["tasks", "2098"]
+                        }
+                    },
+                    "response": []
+                }
+            ]
+        }
+    ]
+}
